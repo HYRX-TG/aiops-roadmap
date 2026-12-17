@@ -158,3 +158,13 @@ curl -X POST http://localhost:8600/api/ingest \
 ## 许可证
 
 前端知识图谱派生自 [MansoorMajeed/infra-roadmap](https://github.com/MansoorMajeed/infra-roadmap)（请遵守其原始 LICENSE）；本仓库新增的自研引擎、中文内容、vm-agent、DSL、实验文档以 **MIT** 发布。详见 `LICENSE`。
+
+<!-- RELATED-PROJECTS-BLOCK -->
+
+---
+
+## 相关项目
+
+- **embroidery-agent** — 企业私有化 RAG 客服 Agent（同样是 LLM 落地生产环境）
+- **strata-inference-tuning** — 本地大模型推理性能调优实战
+- [个人主页与项目索引](https://github.com/HYRX-TG/HYRX-TG) · [技术博客](https://hyrx-tg.github.io/)
