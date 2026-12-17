@@ -1,3 +1,7 @@
+# ⚠️ 注意：这是上游 fork 遗留的「仅前端」compose，镜像指向第三方 ghcr.io。
+# 本仓库的完整部署（后端 :8600 + 前端 :3000）请用根目录下的 docker-compose.yml：
+#   docker compose -f docker-compose.yml up --build
+# 保留此文件仅为溯源上游来源，不要用它部署本仓库。
 services:
   app:
     image: ghcr.io/mansoormajeed/infra-roadmap:latest

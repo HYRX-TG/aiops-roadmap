@@ -65,6 +65,8 @@ aiops-roadmap/
 ├── alert-diagnosis-workflow.yml  # 可导入 Dify 的告警诊断工作流 DSL 骨架
 ├── vm_probe.py              # 独立故障探针（与 vm-agent 互补，纯 stdlib）
 ├── VM-FAULT-LAB.md          # 6 个真机故障注入实验手册
+├── docs/
+│   └── showcase/            # 自包含展示页（项目深潜 / 前端概览，可直接在浏览器打开）
 ├── docker-compose.yml       # 全栈一键起（后端 + 前端）
 └── compose.yml              # ⚠️ 原作者遗留，仅前端、镜像指向第三方，勿用于本仓库部署
 ```
